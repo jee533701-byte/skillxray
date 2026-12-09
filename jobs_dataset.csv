@@ -1,0 +1,91 @@
+job_id,title,company,location,experience_level,job_type,required_skills,industry
+J001,Data Analyst,Tata Consultancy Services,Bangalore,Entry,Full-time,"python, sql, excel, power bi, statistics, communication",IT Services
+J002,Data Scientist,Infosys,Bangalore,Mid,Full-time,"python, sql, machine learning, statistics, pandas, numpy, tensorflow",IT Services
+J003,AI Engineer,Google,Hyderabad,Mid,Full-time,"python, machine learning, deep learning, tensorflow, pytorch, nlp",Technology
+J004,ML Engineer,Amazon,Chennai,Senior,Full-time,"python, machine learning, mlops, docker, kubernetes, aws, scikit-learn",Technology
+J005,GenAI Engineer,Microsoft,Bangalore,Senior,Full-time,"python, llms, langchain, rag, vector databases, apis, prompt engineering",Technology
+J006,Data Engineer,Accenture,Hyderabad,Mid,Full-time,"python, sql, spark, airflow, etl, aws, docker",IT Services
+J007,Software Developer,Wipro,Pune,Entry,Full-time,"java, python, oop, dbms, git, dsa",IT Services
+J008,Full Stack Developer,Cognizant,Bangalore,Mid,Full-time,"html, css, javascript, react, node.js, mongodb, git",IT Services
+J009,Frontend Developer,Flipkart,Bangalore,Entry,Full-time,"html, css, javascript, react, ui/ux, git",E-commerce
+J010,Backend Developer,Paytm,Noida,Mid,Full-time,"python, java, apis, sql, microservices, docker, git",Fintech
+J011,Cloud Engineer,Capgemini,Mumbai,Mid,Full-time,"aws, azure, linux, networking, terraform, docker",IT Services
+J012,DevOps Engineer,HCLTech,Chennai,Mid,Full-time,"linux, docker, kubernetes, ci/cd, aws, git, jenkins",IT Services
+J013,Cybersecurity Analyst,IBM,Bangalore,Mid,Full-time,"networking, linux, siem, security tools, risk analysis, python",Technology
+J014,Business Analyst,Deloitte,Mumbai,Entry,Full-time,"sql, excel, power bi, communication, requirement analysis",Consulting
+J015,Data Analyst,Wipro,Bangalore,Entry,Full-time,"python, sql, excel, tableau, statistics",IT Services
+J016,Data Scientist,Amazon,Hyderabad,Senior,Full-time,"python, sql, machine learning, deep learning, aws, spark, statistics",Technology
+J017,AI Engineer,Meta,Bangalore,Senior,Full-time,"python, machine learning, deep learning, pytorch, nlp, computer vision",Technology
+J018,Frontend Developer,Razorpay,Bangalore,Mid,Full-time,"html, css, javascript, react, typescript, ui/ux",Fintech
+J019,Backend Developer,Zoho,Chennai,Mid,Full-time,"java, python, apis, sql, microservices, docker",SaaS
+J020,Full Stack Developer,Swiggy,Bangalore,Mid,Full-time,"html, css, javascript, react, node.js, mongodb, aws",Food Tech
+J021,Cloud Engineer,Oracle,Bangalore,Senior,Full-time,"aws, azure, gcp, linux, terraform, docker, kubernetes",Technology
+J022,DevOps Engineer,Zomato,Gurugram,Mid,Full-time,"linux, docker, kubernetes, ci/cd, aws, git, jenkins",Food Tech
+J023,Cybersecurity Analyst,Qualcomm,Bangalore,Senior,Full-time,"networking, linux, siem, security tools, python, risk analysis",Technology
+J024,ML Engineer,Netflix,Bangalore,Senior,Full-time,"python, machine learning, mlops, tensorflow, spark, aws, docker",Technology
+J025,GenAI Engineer,OpenAI partner firm,Bangalore,Mid,Full-time,"python, llms, langchain, rag, vector databases, prompt engineering",AI
+J026,Data Engineer,Flipkart,Bangalore,Mid,Full-time,"python, sql, spark, airflow, etl, aws, kafka",E-commerce
+J027,Software Developer,Infosys,Pune,Entry,Full-time,"java, python, oop, dbms, git, dsa, sql",IT Services
+J028,Business Analyst,EY,Mumbai,Entry,Full-time,"sql, excel, power bi, communication, requirement analysis",Consulting
+J029,Data Analyst,Myntra,Bangalore,Entry,Full-time,"python, sql, excel, tableau, statistics, communication",E-commerce
+J030,Data Scientist,Microsoft,Bangalore,Senior,Full-time,"python, sql, machine learning, deep learning, statistics, azure, spark",Technology
+J031,AI Engineer,NVIDIA,Bangalore,Senior,Full-time,"python, deep learning, pytorch, computer vision, cuda, machine learning",Technology
+J032,Frontend Developer,PhonePe,Bangalore,Mid,Full-time,"html, css, javascript, react, typescript, ui/ux",Fintech
+J033,Backend Developer,Razorpay,Bangalore,Mid,Full-time,"python, apis, sql, microservices, docker, aws",Fintech
+J034,Full Stack Developer,Cred,Bangalore,Mid,Full-time,"html, css, javascript, react, node.js, mongodb, typescript",Fintech
+J035,Cloud Engineer,JPMorgan Chase,Bangalore,Mid,Full-time,"aws, azure, linux, networking, terraform, docker, kubernetes",Finance
+J036,DevOps Engineer,Goldman Sachs,Bangalore,Senior,Full-time,"linux, docker, kubernetes, ci/cd, aws, jenkins, git",Finance
+J037,Cybersecurity Analyst,Paytm,Noida,Mid,Full-time,"networking, linux, siem, security tools, python, risk analysis",Fintech
+J038,ML Engineer,Uber,Bangalore,Senior,Full-time,"python, machine learning, mlops, tensorflow, spark, docker, aws",Technology
+J039,GenAI Engineer,Google,Hyderabad,Senior,Full-time,"python, llms, langchain, rag, vector databases, prompt engineering, nlp",Technology
+J040,Data Engineer,Walmart,Bangalore,Mid,Full-time,"python, sql, spark, airflow, etl, aws, kafka",E-commerce
+J041,Software Developer,Tata Consultancy Services,Chennai,Entry,Full-time,"java, python, oop, dbms, git, dsa, sql",IT Services
+J042,Business Analyst,McKinsey,Mumbai,Entry,Full-time,"sql, excel, power bi, communication, requirement analysis, statistics",Consulting
+J043,Data Analyst,Zoho,Chennai,Entry,Full-time,"python, sql, excel, statistics, communication",SaaS
+J044,Frontend Developer,Zoho,Chennai,Entry,Full-time,"html, css, javascript, react, git, ui/ux",SaaS
+J045,Backend Developer,Swiggy,Bangalore,Mid,Full-time,"python, java, apis, sql, microservices, docker, git",Food Tech
+J046,Cloud Engineer,Infosys,Bangalore,Mid,Full-time,"aws, azure, linux, networking, terraform, docker",IT Services
+J047,DevOps Engineer,Cred,Bangalore,Senior,Full-time,"linux, docker, kubernetes, ci/cd, aws, git, jenkins",Fintech
+J048,Cybersecurity Analyst,Cisco,Bangalore,Senior,Full-time,"networking, linux, siem, security tools, python, risk analysis, ethical hacking",Technology
+J049,ML Engineer,Walmart,Bangalore,Mid,Full-time,"python, machine learning, mlops, tensorflow, spark, aws, docker",E-commerce
+J050,GenAI Engineer,Microsoft,Bangalore,Mid,Full-time,"python, llms, langchain, rag, vector databases, prompt engineering, apis",Technology
+J051,Data Analyst,Accenture,Mumbai,Entry,Full-time,"python, sql, excel, power bi, tableau, statistics",IT Services
+J052,Data Scientist,Deloitte,Bangalore,Mid,Full-time,"python, sql, machine learning, statistics, pandas, numpy",Consulting
+J053,AI Engineer,Amazon,Hyderabad,Mid,Full-time,"python, machine learning, deep learning, tensorflow, nlp, aws",Technology
+J054,Frontend Developer,Google,Hyderabad,Mid,Full-time,"html, css, javascript, react, typescript, ui/ux",Technology
+J055,Full Stack Developer,Amazon,Bangalore,Mid,Full-time,"html, css, javascript, react, node.js, mongodb, aws, docker",Technology
+J056,Backend Developer,IBM,Bangalore,Mid,Full-time,"java, python, apis, sql, microservices, docker, kubernetes",Technology
+J057,Cloud Engineer,TCS,Bangalore,Mid,Full-time,"aws, azure, linux, networking, terraform, docker",IT Services
+J058,DevOps Engineer,Capgemini,Pune,Mid,Full-time,"linux, docker, kubernetes, ci/cd, aws, git, jenkins",IT Services
+J059,Data Analyst,Cognizant,Chennai,Entry,Full-time,"python, sql, excel, statistics, power bi",IT Services
+J060,Business Analyst,KPMG,Mumbai,Entry,Full-time,"sql, excel, power bi, communication, requirement analysis",Consulting
+J061,Prompt Engineer,Anthropic,Bangalore,Mid,Full-time,"python, llms, prompt engineering, nlp, apis",AI
+J062,AI Research Engineer,OpenAI Partner,Hyderabad,Senior,Full-time,"python, machine learning, deep learning, llms, pytorch, nlp",AI
+J063,LLM Engineer,Hugging Face,Bangalore,Mid,Full-time,"python, llms, langchain, rag, vector databases, nlp",AI
+J064,MLOps Engineer,Infosys,Bangalore,Mid,Full-time,"python, mlops, docker, kubernetes, aws, ci/cd, jenkins",IT Services
+J065,BI Developer,TCS,Mumbai,Entry,Full-time,"sql, excel, power bi, tableau, statistics",IT Services
+J066,ETL Developer,Accenture,Chennai,Mid,Full-time,"sql, etl, airflow, python, spark, aws",IT Services
+J067,Big Data Engineer,Cloudera,Bangalore,Senior,Full-time,"python, spark, kafka, etl, airflow, aws, docker",Technology
+J068,Computer Vision Engineer,NVIDIA,Hyderabad,Senior,Full-time,"python, computer vision, deep learning, pytorch, cuda, machine learning",Technology
+J069,NLP Engineer,Google,Bangalore,Senior,Full-time,"python, nlp, deep learning, llms, pytorch, machine learning",Technology
+J070,Site Reliability Engineer,Amazon,Chennai,Senior,Full-time,"linux, aws, docker, kubernetes, networking, ci/cd, git",Technology
+J071,QA Automation Engineer,Cognizant,Pune,Mid,Full-time,"python, java, apis, git, docker, sql",IT Services
+J072,Database Administrator,Oracle,Hyderabad,Mid,Full-time,"sql, dbms, linux, networking, aws",Technology
+J073,API Developer,Postman,Bangalore,Mid,Full-time,"python, java, apis, microservices, docker, git",Technology
+J074,Product Analyst,Flipkart,Bangalore,Entry,Full-time,"sql, excel, statistics, python, power bi, communication",E-commerce
+J075,Analytics Engineer,Swiggy,Bangalore,Mid,Full-time,"sql, python, dbms, etl, airflow, power bi",Food Tech
+J076,Azure Data Engineer,Microsoft,Hyderabad,Mid,Full-time,"python, sql, azure, spark, etl, airflow",Technology
+J077,AWS Data Engineer,Amazon,Bangalore,Mid,Full-time,"python, sql, aws, spark, airflow, etl, kafka",Technology
+J078,Security Engineer,Cisco,Bangalore,Senior,Full-time,"linux, networking, security tools, siem, python, ethical hacking",Technology
+J079,Cloud Security Analyst,IBM,Noida,Mid,Full-time,"aws, azure, linux, networking, security tools, risk analysis",Technology
+J080,Platform Engineer,Zoho,Chennai,Mid,Full-time,"linux, docker, kubernetes, terraform, aws, ci/cd",SaaS
+J081,React Developer,Freshworks,Chennai,Entry,Full-time,"html, css, javascript, react, typescript, git",SaaS
+J082,Node.js Developer,Paytm,Noida,Mid,Full-time,"javascript, node.js, apis, mongodb, docker, git",Fintech
+J083,Java Developer,Infosys,Mysore,Entry,Full-time,"java, oop, dbms, sql, git, dsa",IT Services
+J084,Python Developer,Wipro,Hyderabad,Entry,Full-time,"python, apis, sql, git, dbms",IT Services
+J085,Data Visualization Analyst,Deloitte,Mumbai,Entry,Full-time,"excel, power bi, tableau, sql, communication",Consulting
+J086,Generative AI Analyst,Accenture,Bangalore,Mid,Full-time,"python, llms, prompt engineering, langchain, rag",IT Services
+J087,Research Data Scientist,IBM Research,Bangalore,Senior,Full-time,"python, machine learning, statistics, pandas, numpy, deep learning",Technology
+J088,AI Platform Engineer,Microsoft,Bangalore,Senior,Full-time,"python, llms, mlops, docker, kubernetes, azure",Technology
+J089,DevSecOps Engineer,Capgemini,Pune,Senior,Full-time,"linux, docker, kubernetes, ci/cd, security tools, aws, jenkins",IT Services
+J090,Data Governance Analyst,KPMG,Mumbai,Entry,Full-time,"sql, excel, communication, requirement analysis, statistics",Consulting

@@ -1,0 +1,18 @@
+2026-12-08 21:34:30,570 [OK] job_recommender.py loaded successfully
+2026-12-08 21:34:30,588 [OK] Database initialized
+2026-12-08 21:34:30,615 [OK] Loaded 90 jobs & 57 courses from cache
+2026-12-08 21:34:32,184 [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5000
+ * Running on http://10.118.38.150:5000
+2026-12-08 21:34:32,184 [33mPress CTRL+C to quit[0m
+2026-12-08 21:34:32,386 127.0.0.1 - - [08/Dec/2026 21:34:32] "GET / HTTP/1.1" 200 -
+2026-12-08 21:34:32,500 127.0.0.1 - - [08/Dec/2026 21:34:32] "GET /api/auth/status HTTP/1.1" 200 -
+2026-12-08 21:34:35,017 127.0.0.1 - - [08/Dec/2026 21:34:35] "POST /api/auth/login HTTP/1.1" 200 -
+2026-12-08 21:35:12,455 [RECOMMEND] Request received
+2026-12-08 21:35:12,467 [RECOMMEND] File saved: C:\Users\ELCOT\OneDrive\Documents\resume\.tmp_uploads\resume.pdf, size: 1754 bytes, ext: .pdf
+2026-12-08 21:35:12,509 [RECOMMEND] Extracting text from .pdf file
+2026-12-08 21:35:12,669 [RECOMMEND] Extracted 136 chars
+2026-12-08 21:35:14,021 [HISTORY] Saved analysis for user 1
+2026-12-08 21:35:14,025 127.0.0.1 - - [08/Dec/2026 21:35:14] "POST /api/recommend HTTP/1.1" 200 -
+2026-12-08 21:36:26,956 127.0.0.1 - - [08/Dec/2026 21:36:26] "GET /api/history HTTP/1.1" 200 -

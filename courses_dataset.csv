@@ -1,0 +1,58 @@
+skill,course,platform,link,certificate
+python,Free Python Course with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/learn-python-basics-free-course-skillup,Free Learning / Free Certificate
+sql,SQL for Data Science,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/sql-for-data-science,Free Learning / Certificate Available
+excel,Excel for Beginners,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/excel-for-beginners,Free Learning / Certificate Available
+power bi,Data Visualization with Power BI,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/data-visualization-with-power-bi,Free Learning / Certificate Available
+tableau,Free Tableau Course with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/free-tableau-course-skillup,Free Learning / Free Certificate
+statistics,Statistics for Data Science,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/statistics-for-data-science,Free Learning / Certificate Available
+pandas,Python Pandas,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/python-pandas,Free Learning / Certificate Available
+numpy,NumPy Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/numpy-tutorial,Free Learning / Certificate Available
+machine learning,Free Machine Learning Algorithms Course,Simplilearn SkillUp,https://www.simplilearn.com/learn-machine-learning-algorithms-free-course-skillup,Free Learning / Free Certificate
+deep learning,Free Deep Learning Course with Certification,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-deep-learning-free-course-skillup,Free Learning / Free Certificate
+tensorflow,Free Deep Learning Course with Certification,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-deep-learning-free-course-skillup,Free Learning / Free Certificate
+pytorch,Free Deep Learning Course with Certification,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-deep-learning-free-course-skillup,Free Learning / Free Certificate
+nlp,Free ChatGPT Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/free-chatgpt-basics-course-skillup,Free Learning / Free Certificate
+computer vision,Free Deep Learning Course with Certification,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-deep-learning-free-course-skillup,Free Learning / Free Certificate
+llms,Free Generative AI Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/free-generative-ai-course-skillup,Free Learning / Free Certificate
+langchain,LangChain for LLM Applications,DeepLearning.AI,https://www.deeplearning.ai/courses/langchain-for-llm-application-development/,Free Learning / Platform Certificate Rules Apply
+rag,Building and Evaluating Advanced RAG Applications,DeepLearning.AI,https://www.deeplearning.ai/courses/building-evaluating-advanced-rag/,Free Learning / Platform Certificate Rules Apply
+vector databases,Vector Databases Embeddings and Retrieval,Pinecone Learn,https://www.pinecone.io/learn/,Free Learning / No Formal Certificate
+mlops,Free Machine Learning Algorithms Course,Simplilearn SkillUp,https://www.simplilearn.com/learn-machine-learning-algorithms-free-course-skillup,Free Learning / Free Certificate
+spark,Data Engineering Foundations,Great Learning Academy,https://www.mygreatlearning.com/academy,Free Learning / Search inside Academy for module
+airflow,Data Engineering Foundations,Great Learning Academy,https://www.mygreatlearning.com/academy,Free Learning / Search inside Academy for module
+etl,Big Data for Beginners 2026 Spark Hadoop Kafka and more,Udemy,https://www.udemy.com/course/the-big-data-developer-course/,Low Cost Learning / Certificate Included
+kafka,Data Engineering Foundations,Great Learning Academy,https://www.mygreatlearning.com/academy,Free Learning / Search inside Academy for module
+docker,Free Docker Course with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/learn-docker-basics-free-course-skillup,Free Learning / Free Certificate
+kubernetes,Free Kubernetes Course & Certification,Simplilearn SkillUp,https://www.simplilearn.com/learn-kubernetes-basics-free-course-skillup,Free Learning / Free Certificate
+ci/cd,DevOps Tools Training,Simplilearn SkillUp,https://www.simplilearn.com/devops-tools-free-course-skillup,Free Learning / Free Certificate
+aws,AWS for Beginners,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/aws-for-beginners,Free Learning / Certificate Available
+azure,Free Cloud Computing Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-cloud-computing-basics-skillup,Free Learning / Free Certificate
+gcp,Free Cloud Computing Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-cloud-computing-basics-skillup,Free Learning / Free Certificate
+terraform,Free Cloud Computing Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/introduction-to-cloud-computing-basics-skillup,Free Learning / Free Certificate
+linux,Linux Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/linux-tutorial,Free Learning / Certificate Available
+networking,Networking Fundamentals,Cisco Networking Academy,https://www.netacad.com/courses/networking-basics,Free Learning / Certificate Available
+jenkins,DevOps Tools Training,Simplilearn SkillUp,https://www.simplilearn.com/devops-tools-free-course-skillup,Free Learning / Free Certificate
+git,Git Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/git-tutorial,Free Learning / Certificate Available
+java,Java Programming Course,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/java-programming,Free Learning / Certificate Available
+oop,Object Oriented Programming in Java,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/object-oriented-programming-in-java,Free Learning / Certificate Available
+dbms,Database Management System,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/database-management-system,Free Learning / Certificate Available
+dsa,Data Structures and Algorithms,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/data-structures-and-algorithms-in-java,Free Learning / Certificate Available
+html,HTML Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/html-tutorial,Free Learning / Certificate Available
+css,Free Full Stack Development Course,Simplilearn SkillUp,https://www.simplilearn.com/free-full-stack-developer-course-skillup,Free Learning / Free Certificate
+javascript,Free JavaScript Course Online with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/learn-javascript-basics-free-course-skillup,Free Learning / Free Certificate
+typescript,TypeScript for Beginners,Simplilearn SkillUp,https://www.simplilearn.com/free-typescript-course-skillup,Free Learning / Certificate Available
+react,React JS Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/react-js-tutorial,Free Learning / Certificate Available
+node.js,Free Node.js Course with Certification,Simplilearn SkillUp,https://www.simplilearn.com/learn-nodejs-basics-free-course-skillup,Free Learning / Free Certificate
+mongodb,MongoDB Tutorial,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/mongodb-tutorial,Free Learning / Certificate Available
+ui/ux,UI UX Design Basics,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/ui-ux-for-beginners,Free Learning / Certificate Available
+apis,Introduction to API and RESTful API,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/introduction-to-api-and-restful-api,Free Learning / Certificate Available
+microservices,Free Full Stack Developer Course with Certificate,Simplilearn SkillUp,https://www.simplilearn.com/learn-full-stack-development-free-skillup,Free Learning / Free Certificate
+siem,Cyber Security Basics,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/cyber-security-basics,Free Learning / Certificate Available
+security tools,Cyber Security Basics,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/cyber-security-basics,Free Learning / Certificate Available
+risk analysis,SWAYAM Management Courses,SWAYAM,https://swayam.gov.in/about,Free Learning / Low Cost Certificate Exam
+ethical hacking,Free Online Courses with Certificates,SkillUp / Simplilearn,https://www.simplilearn.com/skillup-free-online-courses,Free Learning / Free Certificate Platform Catalog
+communication,IIMB Communication Courses on SWAYAM,SWAYAM,https://swayam.gov.in/nc_details/IIMB,Free Learning / Low Cost Certificate Exam
+requirement analysis,Business Analysis Basics,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/business-analysis-basics,Free Learning / Certificate Available
+prompt engineering,Prompt Engineering for ChatGPT,Great Learning,https://www.mygreatlearning.com/academy/learn-for-free/courses/prompt-engineering-for-chatgpt,Free Learning / Certificate Available
+scikit-learn,Free Machine Learning Algorithms Course,Simplilearn SkillUp,https://www.simplilearn.com/learn-machine-learning-algorithms-free-course-skillup,Free Learning / Free Certificate
+cuda,CUDA Learning Paths,NVIDIA Developer,https://developer.nvidia.com/cuda,Free Learning / Platform Badge or Course Completion Varies
